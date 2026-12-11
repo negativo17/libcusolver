@@ -6,7 +6,7 @@
 
 Name:           libcusolver
 Epoch:          2
-Version:        12.4.1.2
+Version:        12.4.2.4
 Release:        1%{?dist}
 Summary:        NVIDIA cuSOLVER library
 License:        CUDA Toolkit
@@ -88,6 +88,9 @@ sed -i \
 %{_libdir}/libcusolver_static.a
 
 %changelog
+* Fri Dec 11 2026 Simone Caronni <negativo17@gmail.com> - 2:12.4.2.4-1
+- Update to 12.4.2.4.
+
 * Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 2:12.4.1.2-1
 - Update to 12.4.1.2.
 
